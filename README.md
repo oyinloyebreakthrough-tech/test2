@@ -6,5 +6,5 @@ Project description
 - #Features
 - #Tech-stack
 - #Getting-started
- - #Prerequisites
- - #Installation
+  - #Prerequisites
+  - #Installation
